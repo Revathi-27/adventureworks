@@ -1,0 +1,16 @@
+{
+	"name": "adventue-azuredatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9f7407c7-ccd4-4f6c-88d5-6389fcae6207",
+		"tenantId": "1927538e-8bec-4616-911c-95c0b96ba683"
+	}
+}
